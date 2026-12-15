@@ -1,13 +1,14 @@
 {
   "name": "discord-railway-sellauth-bot",
   "version": "1.0.0",
-  "description": "Discord bot for sold stats and auto-tag new members",
+  "description": "Discord bot for sold stats, welcome pings, button roles and TikTok notifications",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
-    "axios": "^1.7.7",
-    "discord.js": "^14.16.3"
+    "discord.js": "^14.16.3",
+    "express": "^4.21.0",
+    "mongodb": "^6.12.0"
   }
 }
